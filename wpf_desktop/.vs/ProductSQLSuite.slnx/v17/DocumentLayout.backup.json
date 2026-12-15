@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Thorty\\Documents\\Projekte\\AI-sql-agent\\wpf_desktop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{157755A0-0398-2072-6278-E9FE90F41194}|ProductEditor\\ProductEditor.csproj|c:\\users\\thorty\\documents\\projekte\\ai-sql-agent\\wpf_desktop\\producteditor\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{157755A0-0398-2072-6278-E9FE90F41194}|ProductEditor\\ProductEditor.csproj|solutionrelative:producteditor\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Thorty\\Documents\\Projekte\\AI-sql-agent\\wpf_desktop\\ProductEditor\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ProductEditor\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Thorty\\Documents\\Projekte\\AI-sql-agent\\wpf_desktop\\ProductEditor\\MainWindow.xaml",
+              "RelativeToolTip": "ProductEditor\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-12T20:28:01.801Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "6Y5nNg/LkDI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Thorty\\Documents\\Projekte\\AI-sql-agent\\wpf_desktop\\ProductEditor\\ProductEditor.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Thorty\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\Thorty\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.0\\microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\Thorty\\.nuget\\packages\\npgsql\\8.0.3\\npgsql.8.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Common/Common.csproj" />
+  <Project Path="ProductEditor/ProductEditor.csproj" />
+  <Project Path="SQLChat/SQLChat.csproj" />
+</Solution>

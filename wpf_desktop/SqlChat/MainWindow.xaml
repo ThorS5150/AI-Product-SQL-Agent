@@ -1,0 +1,78 @@
+<Window x:Class="SqlChat.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Product Assistant" Width="900" Height="700">
+    <Window.Resources>
+        <BooleanToVisibilityConverter x:Key="BoolToVis"/>
+    </Window.Resources>
+
+    <Grid Margin="16" Background="AliceBlue">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <!-- 0: Optionen -->
+            <RowDefinition Height="Auto"/>
+            <!-- 1: Eingabe -->
+            <RowDefinition Height="Auto"/>
+            <!-- 2: Fortschritt -->
+            <RowDefinition Height="Auto"/>
+            <!-- 3: Hörstatus -->
+            <RowDefinition Height="Auto"/>
+            <!-- 4: Fehler -->
+            <RowDefinition Height="Auto"/>
+            <!-- 5: Antwort -->
+            <RowDefinition Height="Auto"/>
+            <!-- 6: SQL -->
+            <RowDefinition Height="*"/>
+            <!-- 7: Tabelle -->
+        </Grid.RowDefinitions>
+        <Image Grid.Row="0" Source="/Assets/DDI.png" Height="75" HorizontalAlignment="Left" Margin="0,0,0,10"/>
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,8">
+            
+            <ComboBox Width="120"
+                      ItemsSource="{Binding Languages}"
+                      SelectedValue="{Binding Language}"
+                      SelectedValuePath="Code"
+                      DisplayMemberPath="Label"/>
+            <CheckBox Content="Read answer aloud" IsChecked="{Binding ReadAloud}"
+                      VerticalAlignment="Center" Margin="16,0,0,0"/>
+        </StackPanel>
+
+        <DockPanel Grid.Row="2">
+            <Button DockPanel.Dock="Right" Content="Stop" Command="{Binding StopVoiceCommand }"
+        Padding="10,4" Margin="8,0,0,0" ToolTip="Stop Voice"/>
+            <Button DockPanel.Dock="Right" Content="Ask" Command="{Binding AskCommand}"
+                    Padding="16,4" Margin="8,0,0,0"/>
+            <Button DockPanel.Dock="Right" Content="🎤" Command="{Binding ToggleMicCommand}"
+                    Padding="10,4" Margin="8,0,0,0" ToolTip="Voice input"/>
+            
+            <TextBox Text="{Binding Question, UpdateSourceTrigger=PropertyChanged}"
+                     FontSize="14" Padding="6">
+                <TextBox.InputBindings>
+                    <KeyBinding Key="Return" Command="{Binding AskCommand}"/>
+                </TextBox.InputBindings>
+            </TextBox>
+        </DockPanel>
+
+        <ProgressBar Grid.Row="3" Height="4" Margin="0,8,0,0" IsIndeterminate="True"
+                     Visibility="{Binding IsBusy, Converter={StaticResource BoolToVis}}"/>
+
+        <TextBlock Grid.Row="4" Text="Listening…" Foreground="Gray" Margin="0,4,0,0"
+                   Visibility="{Binding IsListening, Converter={StaticResource BoolToVis}}"/>
+
+        <TextBlock Grid.Row="5" Text="{Binding Error}" Foreground="DarkRed"
+                   TextWrapping="Wrap" Margin="0,8,0,0"/>
+
+        <TextBlock Grid.Row="6" Text="{Binding Answer}" FontSize="15" Height="200"
+                   TextWrapping="Wrap" Margin="0,8,0,0"/>
+
+        <Image Source="{Binding ChartImage}" MaxHeight="400" Margin="0.8" Stretch="Uniform" HorizontalAlignment="Left" />
+
+        <Expander Grid.Row="7" Header="Generated SQL" Margin="0,8,0,0">
+            <TextBox Text="{Binding Sql, Mode=OneWay}" IsReadOnly="True"
+                     FontFamily="Consolas" TextWrapping="Wrap"/>
+        </Expander>
+
+        <DataGrid Grid.Row="8" Margin="0,8,0,0" ItemsSource="{Binding Table}"
+                  IsReadOnly="True" AutoGenerateColumns="True"/>
+    </Grid>
+</Window>
