@@ -2,6 +2,8 @@
 
 A local agent that answers natural-language questions about a PostgreSQL product database.
 
+!Demo(images(demo_AI_SQLAgent.git)
+
 **Stack:** PostgreSQL (locally installed) · MCP server (Python, FastMCP) · LangGraph agent with Claude Haiku · FastAPI · React (Vite)
 
 ```
